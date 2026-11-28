@@ -21,6 +21,7 @@ Repositori ini terdiri atas dua bagian. Bagian 1 menjalankan skrip *benchmark* r
 ```
 qcsmote-replication/
 ├── README.md                          dokumen ini
+├── LICENSE                            lisensi MIT
 ├── replication-benchmark/             Bagian 1: skrip resmi penulis tanpa perubahan
 │   ├── README.md                      rincian teknis
 │   ├── replication_qcsmote.ipynb      versi notebook yang berdiri sendiri
@@ -131,7 +132,11 @@ Kode QC-SMOTE, data KEEL, dan data OpenML tidak disalin ke repositori ini. Skrip
 
 Berkas PDF paper dan teks halamannya juga tidak disertakan karena dilindungi hak cipta. Yang disimpan hanya angka tabel di `replication-published/config/published_numbers.json`. Pekerjaan lain untuk penelitian rekan saya yang belum terbit tidak dimasukkan ke repositori ini.
 
-## 7. Riwayat pekerjaan
+## 7. Lisensi
+
+Kode, dokumen, dan hasil yang saya buat di repositori ini berlisensi MIT, seperti tertulis di berkas [`LICENSE`](LICENSE). Lisensi itu tidak berlaku untuk dua bagian milik penulis QC-SMOTE. Bagian pertama adalah salinan berkas hasil penulis di `replication-benchmark/results/authors_repo/`, dan bagian kedua adalah potongan kode resmi yang dikutip di `replication-published/qc_variants.py` untuk membuat varian ablasi. Keduanya tetap berlisensi Apache-2.0, dan salinan lisensinya disertakan di `replication-benchmark/results/authors_repo/LICENSE`. Angka tabel di `published_numbers.json` dikutip dari paper untuk keperluan perbandingan.
+
+## 8. Riwayat pekerjaan
 
 | Tanggal | Pekerjaan |
 |---|---|
@@ -139,7 +144,7 @@ Berkas PDF paper dan teks halamannya juga tidak disertakan karena dilindungi hak
 | 28 November 2026 | Angka dicocokkan dengan versi terbit, lalu eksperimen Tabel 2–12 dijalankan (Bagian 2). |
 | 28 November 2026 | Kode dan keluaran Bagian 1 diterjemahkan ke bahasa Inggris dan dijalankan ulang, dengan hasil yang sama persis. |
 
-## 8. Rujukan
+## 9. Rujukan
 
 - P. Upman dan S. N. Gowda. QC-SMOTE: Quality-controlled SMOTE for imbalanced classification. *Neurocomputing* 711 (2027) 135492. https://doi.org/10.1016/j.neucom.2026.135492
 - Kode resmi QC-SMOTE: https://github.com/parthupman/QC-SMOTE, *commit* `7fdece814bde7b50bff588075e95b1cc76da85ed`.
