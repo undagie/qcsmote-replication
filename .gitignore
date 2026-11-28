@@ -1,0 +1,17 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+catboost_info/
+
+# Third-party code and data are not redistributed: replication-benchmark/scripts/01_prepare.py
+# downloads them from their original sources and checks every file against config/sources.json.
+replication-benchmark/vendor/
+
+# Extra packages (pip --target) and the OpenML cache, installed or fetched on first use.
+replication-published/vendor/
+
+# Temporary working folders and partial outputs
+replication-benchmark/results/diagnosis_work/
+replication-benchmark/results/*/work/
+replication-published/results/*.csv.tmp

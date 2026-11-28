@@ -1,0 +1,45 @@
+[1] rusboost none ecoli1 done
+[2] rusboost none ecoli2 done
+[3] rusboost none ecoli3 done
+[4] rusboost none ecoli4 done
+[5] rusboost none glass-0-1-2-3_vs_4-5-6 done
+[6] rusboost none glass0 done
+[7] rusboost none glass1 done
+[8] rusboost none glass6 done
+[9] rusboost none newthyroid2 done
+[10] rusboost none page-blocks-1-3_vs_4 done
+[11] rusboost none page-blocks0 done
+[12] rusboost none pima done
+[13] rusboost none segment0 done
+[14] rusboost none shuttle-c0-vs-c4 done
+[15] rusboost none vehicle0 done
+  vehicle1: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+[16] rusboost none vehicle1 done
+[17] rusboost none vehicle2 done
+  vehicle3: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+[18] rusboost none vehicle3 done
+[19] rusboost none vowel0 done
+[20] rusboost none wisconsin done
+[21] rusboost none yeast-0-5-6-7-9_vs_4 done
+  yeast-1-2-8-9_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast-1-2-8-9_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast-1-2-8-9_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+[22] rusboost none yeast-1-2-8-9_vs_7 done
+  yeast-1-4-5-8_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast-1-4-5-8_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast-1-4-5-8_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast-1-4-5-8_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast-1-4-5-8_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+[23] rusboost none yeast-1-4-5-8_vs_7 done
+  yeast-1_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast-1_vs_7: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+[24] rusboost none yeast-1_vs_7 done
+[25] rusboost none yeast-2_vs_4 done
+[26] rusboost none yeast-2_vs_8 done
+  yeast1: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+  yeast1: rusboost could not be fit (BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.)
+[27] rusboost none yeast1 done
+[28] rusboost none yeast3 done
+[29] rusboost none yeast4 done
+[30] rusboost none yeast5 done
+wrote results\rusboost__none.csv in 17 s

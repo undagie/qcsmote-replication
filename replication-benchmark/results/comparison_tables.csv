@@ -1,0 +1,93 @@
+Table,Row,Column,Paper arXiv v1,Authors repo,Replication,Replication = repo,Replication matches paper,Repo matches paper
+2,SMOTE,AUC_Score,0.8731,0.8731,0.8731,yes,yes,yes
+2,SMOTE,AUC_Rank,6.2500,6.2500,6.2500,yes,yes,yes
+2,SMOTE,AUC_Win,1,1,1,yes,yes,yes
+2,SMOTE,F1_Score,0.7579,0.7579,0.7579,yes,yes,yes
+2,SMOTE,F1_Rank,6.5167,6.5167,6.5167,yes,yes,yes
+2,SMOTE,F1_Win,1,1,1,yes,yes,yes
+2,B-SMOTE1,AUC_Score,0.8807,0.8807,0.8807,yes,yes,yes
+2,B-SMOTE1,AUC_Rank,4.4500,4.4500,4.4500,yes,yes,yes
+2,B-SMOTE1,AUC_Win,1,1,1,yes,yes,yes
+2,B-SMOTE1,F1_Score,0.7792,0.7792,0.7792,yes,yes,yes
+2,B-SMOTE1,F1_Rank,4.2667,4.3000,4.3000,yes,no,no
+2,B-SMOTE1,F1_Win,1,1,1,yes,yes,yes
+2,SMOTE-WE,AUC_Score,0.8667,0.8667,0.8667,yes,yes,yes
+2,SMOTE-WE,AUC_Rank,6.3333,6.3333,6.3333,yes,yes,yes
+2,SMOTE-WE,AUC_Win,1,1,1,yes,yes,yes
+2,SMOTE-WE,F1_Score,0.6464,0.6464,0.6464,yes,yes,yes
+2,SMOTE-WE,F1_Rank,8.4000,8.4000,8.3667,no,no,yes
+2,SMOTE-WE,F1_Win,1,1,1,yes,yes,yes
+2,K-SMOTE,AUC_Score,0.8798,0.8798,0.8798,yes,yes,yes
+2,K-SMOTE,AUC_Rank,4.7000,4.7000,4.7000,yes,yes,yes
+2,K-SMOTE,AUC_Win,1,1,1,yes,yes,yes
+2,K-SMOTE,F1_Score,0.7936,0.7936,0.7936,yes,yes,yes
+2,K-SMOTE,F1_Rank,3.2833,3.2500,3.2500,yes,no,no
+2,K-SMOTE,F1_Win,4,5,5,yes,no,no
+2,RSMOTE,AUC_Score,0.8562,0.8562,0.8562,yes,yes,yes
+2,RSMOTE,AUC_Rank,7.8667,7.8667,7.8667,yes,yes,yes
+2,RSMOTE,AUC_Win,1,1,1,yes,yes,yes
+2,RSMOTE,F1_Score,0.7544,0.7544,0.7544,yes,yes,yes
+2,RSMOTE,F1_Rank,6.7167,6.7833,6.7500,no,no,no
+2,RSMOTE,F1_Win,1,1,1,yes,yes,yes
+2,SMOTEWB,AUC_Score,0.8689,0.8689,0.8689,yes,yes,yes
+2,SMOTEWB,AUC_Rank,6.5667,6.5667,6.5667,yes,yes,yes
+2,SMOTEWB,AUC_Win,1,1,1,yes,yes,yes
+2,SMOTEWB,F1_Score,0.7692,0.7692,0.7692,yes,yes,yes
+2,SMOTEWB,F1_Rank,5.6667,5.6667,5.7000,no,no,yes
+2,SMOTEWB,F1_Win,1,1,1,yes,yes,yes
+2,SMOTE-CD,AUC_Score,0.8799,0.8799,0.8799,yes,yes,yes
+2,SMOTE-CD,AUC_Rank,5.1833,5.1833,5.1833,yes,yes,yes
+2,SMOTE-CD,AUC_Win,1,1,1,yes,yes,yes
+2,SMOTE-CD,F1_Score,0.7567,0.7567,0.7567,yes,yes,yes
+2,SMOTE-CD,F1_Rank,5.9167,5.9500,5.9167,no,yes,no
+2,SMOTE-CD,F1_Win,1,1,1,yes,yes,yes
+2,VS-SMOTE,AUC_Score,0.8977,0.8977,0.8977,yes,yes,yes
+2,VS-SMOTE,AUC_Rank,2.4833,2.4833,2.4833,yes,yes,yes
+2,VS-SMOTE,AUC_Win,2,2,2,yes,yes,yes
+2,VS-SMOTE,F1_Score,0.8200,0.8200,0.8200,yes,yes,yes
+2,VS-SMOTE,F1_Rank,1.9000,1.8667,1.8667,yes,no,no
+2,VS-SMOTE,F1_Win,11,12,12,yes,no,no
+2,QC-SMOTE,AUC_Score,0.9321,0.9309,0.9309,yes,no,no
+2,QC-SMOTE,AUC_Rank,1.1667,1.1667,1.1667,yes,yes,yes
+2,QC-SMOTE,AUC_Win,29,29,29,yes,yes,yes
+2,QC-SMOTE,F1_Score,0.8408,0.8437,0.8441,no,no,no
+2,QC-SMOTE,F1_Rank,1.6667,2.2667,2.3333,no,no,no
+2,QC-SMOTE,F1_Win,17,16,16,yes,no,no
+3,Mild / SMOTE,AUC,0.8699,0.8699,0.8699,yes,yes,yes
+3,Mild / SMOTE,F1,0.8035,0.8035,0.8035,yes,yes,yes
+3,Mild / VS-SMOTE,AUC,0.8936,0.8936,0.8936,yes,yes,yes
+3,Mild / VS-SMOTE,F1,0.8356,0.8356,0.8356,yes,yes,yes
+3,Mild / QC-SMOTE,AUC,0.9219,0.9219,0.9218,no,no,yes
+3,Mild / QC-SMOTE,F1,0.8433,0.8433,0.8460,no,no,yes
+3,Moderate / SMOTE,AUC,0.9137,0.9137,0.9137,yes,yes,yes
+3,Moderate / SMOTE,F1,0.8195,0.8195,0.8195,yes,yes,yes
+3,Moderate / VS-SMOTE,AUC,0.9326,0.9326,0.9326,yes,yes,yes
+3,Moderate / VS-SMOTE,F1,0.8745,0.8745,0.8745,yes,yes,yes
+3,Moderate / QC-SMOTE,AUC,0.9643,0.9643,0.9645,no,no,yes
+3,Moderate / QC-SMOTE,F1,0.8917,0.8917,0.8903,no,no,yes
+3,High / SMOTE,AUC,0.8087,0.8087,0.8087,yes,yes,yes
+3,High / SMOTE,F1,0.5806,0.5806,0.5806,yes,yes,yes
+3,High / VS-SMOTE,AUC,0.8442,0.8442,0.8442,yes,yes,yes
+3,High / VS-SMOTE,F1,0.7018,0.7018,0.7018,yes,yes,yes
+3,High / QC-SMOTE,AUC,0.8878,0.8878,0.8876,no,no,yes
+3,High / QC-SMOTE,F1,0.7621,0.7621,0.7617,no,no,yes
+6,QC-SMOTE vs SMOTE,AUC_p,1.5e-05,1.538e-05,1.538e-05,yes,yes,yes
+6,QC-SMOTE vs SMOTE,F1_p,1.9e-05,1.899e-05,2.109e-05,no,no,yes
+6,QC-SMOTE vs B-SMOTE1,AUC_p,1.5e-05,1.538e-05,1.538e-05,yes,yes,yes
+6,QC-SMOTE vs B-SMOTE1,F1_p,5.8e-05,5.849e-05,5.307e-05,no,no,yes
+6,QC-SMOTE vs K-SMOTE,AUC_p,1.5e-05,1.538e-05,1.538e-05,yes,yes,yes
+6,QC-SMOTE vs K-SMOTE,F1_p,0.0051,0.005115,0.003562,no,no,yes
+6,QC-SMOTE vs RSMOTE,AUC_p,1.5e-05,1.538e-05,1.538e-05,yes,yes,yes
+6,QC-SMOTE vs RSMOTE,F1_p,1.9e-05,1.899e-05,2.4e-05,no,no,yes
+6,QC-SMOTE vs SMOTE-CD,AUC_p,1.5e-05,1.538e-05,1.538e-05,yes,yes,yes
+6,QC-SMOTE vs SMOTE-CD,F1_p,2.6e-05,2.612e-05,3.2e-05,no,no,yes
+6,QC-SMOTE vs VS-SMOTE,AUC_p,1.5e-05,1.538e-05,1.538e-05,yes,yes,yes
+6,QC-SMOTE vs VS-SMOTE,F1_p,0.127,0.1274,0.08962,no,no,yes
+7,SMOTE,MeanRuntime_s,0.0009,0.0009,0.0019,no,no,yes
+7,SMOTE,Relative,1.00,1.00,1.00,yes,yes,yes
+7,K-SMOTE,MeanRuntime_s,0.0090,0.0090,0.0793,no,no,yes
+7,K-SMOTE,Relative,9.84,9.84,42.23,no,no,yes
+7,VS-SMOTE,MeanRuntime_s,0.1905,0.1905,1.3846,no,no,yes
+7,VS-SMOTE,Relative,208.73,208.73,737.77,no,no,yes
+7,QC-SMOTE,MeanRuntime_s,0.0360,0.0360,0.0882,no,no,yes
+7,QC-SMOTE,Relative,39.47,39.47,46.97,no,no,yes

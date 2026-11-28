@@ -1,0 +1,8 @@
+[1] catboost qc_no_allocation ecoli4 done
+[2] catboost qc_no_allocation page-blocks-1-3_vs_4 done
+[3] catboost qc_no_allocation yeast-1-2-8-9_vs_7 done
+[4] catboost qc_no_allocation yeast-1-4-5-8_vs_7 done
+[5] catboost qc_no_allocation yeast-2_vs_8 done
+[6] catboost qc_no_allocation yeast4 done
+[7] catboost qc_no_allocation yeast5 done
+wrote results\catboost__qc_no_allocation.csv in 104 s

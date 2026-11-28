@@ -1,0 +1,28 @@
+yeast        none     F1 0.5252  fallback folds 0
+yeast        smote    F1 0.5252  fallback folds 25
+yeast        bsmote1  F1 0.5252  fallback folds 25
+yeast        qc       F1 0.5497  fallback folds 0
+ecoli        none     F1 0.7440  fallback folds 0
+ecoli        smote    F1 0.7440  fallback folds 25
+ecoli        bsmote1  F1 0.7440  fallback folds 25
+ecoli        qc       F1 0.7088  fallback folds 0
+glass        none     F1 0.6892  fallback folds 0
+glass        smote    F1 0.7523  fallback folds 0
+glass        bsmote1  F1 0.7439  fallback folds 0
+glass        qc       F1 0.7231  fallback folds 0
+page-blocks  none     F1 0.8820  fallback folds 0
+page-blocks  smote    F1 0.8297  fallback folds 0
+page-blocks  bsmote1  F1 0.8299  fallback folds 0
+page-blocks  qc       F1 0.8438  fallback folds 0
+vehicle      none     F1 0.7575  fallback folds 0
+vehicle      smote    F1 0.7590  fallback folds 0
+vehicle      bsmote1  F1 0.7604  fallback folds 0
+vehicle      qc       F1 0.7617  fallback folds 0
+segment      none     F1 0.9796  fallback folds 0
+segment      smote    F1 0.9796  fallback folds 0
+segment      bsmote1  F1 0.9796  fallback folds 0
+segment      qc       F1 0.9796  fallback folds 0
+mean none     0.7629
+mean smote    0.7650
+mean bsmote1  0.7638
+mean qc       0.7611

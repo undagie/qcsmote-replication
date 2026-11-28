@@ -1,0 +1,249 @@
+{
+  "repo": {
+    "owner": "parthupman",
+    "name": "QC-SMOTE",
+    "commit": "7fdece814bde7b50bff588075e95b1cc76da85ed",
+    "commit_date": "2026-07-23T00:55:38Z",
+    "zip_url": "https://github.com/parthupman/QC-SMOTE/archive/7fdece814bde7b50bff588075e95b1cc76da85ed.zip",
+    "note": "The zip contents are checked file by file against the git blob hashes (SHA-1) of this commit, not against a hash of the zip, because GitHub does not guarantee byte-identical archive zips.",
+    "files": {
+      ".gitignore": "92cf244e45c70f4494e71587f25a99dc2f5e04ee",
+      "LICENSE": "5766bca1f1dd7fa66ca8116fdd259990d1d907e1",
+      "README.md": "8d237d2dc4360876d8b34eb81290fcf192ea9063",
+      "benchmark/build_paper_tables.py": "c8dcd5bf58ba91bdd9fa13f1c13837074a8dc2c6",
+      "benchmark/qc_smote_catboost_metrics.csv": "470cf09d9ae50deb708c5c7378711c1b5e36d268",
+      "benchmark/run_catboost_paper_metrics.py": "db9ad89778ca2e64ee97d60a35405ce5f295bf30",
+      "benchmark/run_runtime.py": "efbed773237681118beb06bb6e399e92b2874b65",
+      "data/published_vs_smote_baselines.csv": "a364393cd5c1e2ca7aed21076acde9c0f7692d0f",
+      "qc_smote/__init__.py": "04e684d2088f2fd1ecc278baae09571d4e3eff71",
+      "qc_smote/_best_of_k.py": "2191f05ef9b4bf074eab7f06d654c6440bb192dc",
+      "qc_smote/_qc_smote.py": "d42dbbec8131f59653d0849d5c90772b41284e2e",
+      "qc_smote/_regimes.py": "b640e044d34a61e71bc6661613a35714a894da24",
+      "qc_smote/_utils.py": "aab017873729fa73d08c44eb89089dac2d40d6d8",
+      "requirements.txt": "2bffc02cd04e3428d8e923a00ec296837ebf557a",
+      "results/table2_main.csv": "4b3c1316cb706b11e52b2793437e116b10cbf071",
+      "results/table3_regime.csv": "e1e4e23f86666a7ae23e3f4831b1579d1b03cbf5",
+      "results/table6_significance.csv": "fefedbb649c116c959d59b1ca743c8ff5449a1bf",
+      "results/table7_runtime.csv": "b7afef4d55128e5ddbbcfdfeb10228548139dab5",
+      "setup.py": "914951370ac013c99f0f45b7b4b7b8c5b0686270"
+    }
+  },
+  "keel": {
+    "note": "Source: the official KEEL repository (https://sci2s.ugr.es/keel/imbalanced.php), full dataset files (not the 5-fold partitions). 'name' is the name the QC-SMOTE code asks for; 'keel_name' is the .dat file name inside the KEEL zip. For newthyroid2 the zip is called new-thyroid2.zip but holds newthyroid2.dat, so nothing is renamed.",
+    "datasets": [
+      {
+        "name": "ecoli1",
+        "keel_name": "ecoli1",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/ecoli1.zip",
+        "sha256_zip": "8e105f21a33e1eddb90ee8fc9139d940d6f428e3829ebc4737b8a437c18c750d",
+        "sha256_dat": "db97bb70273d5d6eb21e036f3f2d7100ef22e44afed8a35026e4b246915f7516"
+      },
+      {
+        "name": "ecoli2",
+        "keel_name": "ecoli2",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/ecoli2.zip",
+        "sha256_zip": "def399f8e74a577679c129e4de20ec3cd1fc491acfa2a415040ef9a2cca989f6",
+        "sha256_dat": "0fd2a70626e5361c9676ce80088c501c865320195396434e175e1f0c555d044a"
+      },
+      {
+        "name": "ecoli3",
+        "keel_name": "ecoli3",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/ecoli3.zip",
+        "sha256_zip": "706090b031a17a75a7dbec22b24979e5b14879efe82feb829669596613e30336",
+        "sha256_dat": "1316077f98ffb7044d0381d947b6955662cce574ac436bbb17979a710427154b"
+      },
+      {
+        "name": "ecoli4",
+        "keel_name": "ecoli4",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/ecoli4.zip",
+        "sha256_zip": "75f3a62a1d23b0081976131f6c18331219e29b07ea616620a650b68a27c831d7",
+        "sha256_dat": "1890c32ba2550cfe106d0524ebf6a42c2b50730f6521bd4f22eb58e7bda86bcb"
+      },
+      {
+        "name": "glass-0-1-2-3_vs_4-5-6",
+        "keel_name": "glass-0-1-2-3_vs_4-5-6",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/glass-0-1-2-3_vs_4-5-6.zip",
+        "sha256_zip": "77240c0ab4b8cd806692cd266f475a556ed82a879b3a53528ae0e821aae6a990",
+        "sha256_dat": "67552176e09a3c980ad1c6a2140aba5375b94a6180095fa0632ea168c58bd955"
+      },
+      {
+        "name": "glass0",
+        "keel_name": "glass0",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/glass0.zip",
+        "sha256_zip": "3c4015b1005734f13951781fcecc5a090783cedf69e9513503d16904a6349238",
+        "sha256_dat": "e3e736f0f60442e3bd923a0ccd16aa23d19990622d69ebcf00b15701a81fe135"
+      },
+      {
+        "name": "glass1",
+        "keel_name": "glass1",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/glass1.zip",
+        "sha256_zip": "086f91aa43b6a767775620735c001a10f533460a8d52bc770fd8f08b67d79e0e",
+        "sha256_dat": "21d3e8df93962d87a99561235d4281d3f3120a2beba7a2805b343063a7068c9d"
+      },
+      {
+        "name": "glass6",
+        "keel_name": "glass6",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/glass6.zip",
+        "sha256_zip": "48ddbaf671a6001233445a263473facb1e3b0504311147ec98b73104ec8de2d2",
+        "sha256_dat": "aab1a0cc86ccb6ce766034eb915756698748b58e8164e6b0f663b13290668dee"
+      },
+      {
+        "name": "newthyroid2",
+        "keel_name": "newthyroid2",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/new-thyroid2.zip",
+        "sha256_zip": "5fa96f1df9906c6766dfc6193b858fda8a62e8b3672fb59f468b9bcc21127679",
+        "sha256_dat": "1a30b2a0b3f9436e7ee53bab70617d86e49aa21457a2e79ea35864b524c3c929"
+      },
+      {
+        "name": "page-blocks-1-3_vs_4",
+        "keel_name": "page-blocks-1-3_vs_4",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/page-blocks-1-3_vs_4.zip",
+        "sha256_zip": "e7650a9265b8bb95cf8ee0d307e6b3e44c56f68a294003ba8a803dc3974b034c",
+        "sha256_dat": "f0d1a3d48e927b77babc1049aae0733211852454f63fc1db5e8e0e0cfc00fd99"
+      },
+      {
+        "name": "page-blocks0",
+        "keel_name": "page-blocks0",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/page-blocks0.zip",
+        "sha256_zip": "82b3c11b0bb0e84357033faecebf5fa91d93cb4c41eac48b815a949a4e59a86d",
+        "sha256_dat": "c46bf830740d44bf8d4042b1679424857bcfd770568d2c250f92a91a12d425b2"
+      },
+      {
+        "name": "segment0",
+        "keel_name": "segment0",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/segment0.zip",
+        "sha256_zip": "ed1e778dc9d4aa217ab2ea6bfeb45bb4930c144fc57ab1f3782cd4b0cd3bb221",
+        "sha256_dat": "687eba2ccc7abb653b902b2885a8c6761fcf30d86d6f978270828ab1c77678df"
+      },
+      {
+        "name": "shuttle-c0-vs-c4",
+        "keel_name": "shuttle-c0-vs-c4",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/shuttle-c0-vs-c4.zip",
+        "sha256_zip": "770cc52997e3aa1a2b4ceb91cd8545bad711ca5ca5a9312b062136f63b76bba6",
+        "sha256_dat": "0299726856d33936acb0a6568afb8fbf370881f194715eb3e13c648eb3c43619"
+      },
+      {
+        "name": "vehicle0",
+        "keel_name": "vehicle0",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/vehicle0.zip",
+        "sha256_zip": "a599880e58839fce1555eb668019094110d52b766c9857b9d37570516afa6aec",
+        "sha256_dat": "e43bd1de76febca9053f4de90c65a10cdf7bd4f61193d1405305fa5ecebab058"
+      },
+      {
+        "name": "vehicle1",
+        "keel_name": "vehicle1",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/vehicle1.zip",
+        "sha256_zip": "f27299ca2350d67e337c1e122d222e7fcbcc8f2fd2c183e26b06c19e2e1e99b8",
+        "sha256_dat": "737e5ca08e5391c7eb3a576d833304b963daf435c49607808bf5413d24e2ae3e"
+      },
+      {
+        "name": "vehicle2",
+        "keel_name": "vehicle2",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/vehicle2.zip",
+        "sha256_zip": "e30d640752c8f5c5313de8af7aa651151556cc954fa6b90b8a07be49fcf54209",
+        "sha256_dat": "42114607da36005b31a9f66244bb148d03f35895dc8015241b4c902b3e30689e"
+      },
+      {
+        "name": "vehicle3",
+        "keel_name": "vehicle3",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/vehicle3.zip",
+        "sha256_zip": "def0dd908c6b9753c7e8dfc54b0ca764d67e6632f480954195510cbee60aea2b",
+        "sha256_dat": "ea0b8e0d0d887584a8a22066fb47aa5c22755f5c1f8c403209acad5d48affeda"
+      },
+      {
+        "name": "vowel0",
+        "keel_name": "vowel0",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/vowel0.zip",
+        "sha256_zip": "0164996590fa37212f996964390b4ed71ae723d9432178dbdad5aaff630cea38",
+        "sha256_dat": "478dab0fcc87f8932e9481af3dd66dfa99601ba8b72c49d2525cba04b7f6cf76"
+      },
+      {
+        "name": "wisconsin",
+        "keel_name": "wisconsin",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/wisconsin.zip",
+        "sha256_zip": "75d2928f864bfe97c003757006f60dac7aa5bfaa539240f0cc820927affd2aa3",
+        "sha256_dat": "c399588753fd39d066bbf407b0803630bd6eacd508d7fd0b92e364ddc4071681"
+      },
+      {
+        "name": "yeast-0-5-6-7-9_vs_4",
+        "keel_name": "yeast-0-5-6-7-9_vs_4",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast-0-5-6-7-9_vs_4.zip",
+        "sha256_zip": "b116e11cc5c1a74f131981d91ee87bdabf44d8641f58ac7b603f09ef77bb338c",
+        "sha256_dat": "8ea9fbf9bb4a997ec2d148e6824446e09c6fddde9adc4c1c1b708e17260d01e7"
+      },
+      {
+        "name": "yeast-1-2-8-9_vs_7",
+        "keel_name": "yeast-1-2-8-9_vs_7",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast-1-2-8-9_vs_7.zip",
+        "sha256_zip": "75a24e53e4a2c770e7cecdecfd51436bb4120f1dd315fd12ebd2b94c6b83c0aa",
+        "sha256_dat": "dd745b0cf0c61f035f362d5cc7a57c84a422f3029c18f20db2b6caa548f32237"
+      },
+      {
+        "name": "yeast-1-4-5-8_vs_7",
+        "keel_name": "yeast-1-4-5-8_vs_7",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast-1-4-5-8_vs_7.zip",
+        "sha256_zip": "b44b01cad23aad9ffe42192d6c38bbbfa1faaf0dc8f7a9a2339b13a26a8143ef",
+        "sha256_dat": "57bfaa9e7eae3a0f6c836973e17e98bd19840d4fd6269abc4405583a0358ab21"
+      },
+      {
+        "name": "yeast-1_vs_7",
+        "keel_name": "yeast-1_vs_7",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast-1_vs_7.zip",
+        "sha256_zip": "ed7cf6cb7968389cfdddf60758bdb921c56b888fa38dbfd4f36d14d2ae31b087",
+        "sha256_dat": "f0df386fd07cdc1a6e90f51308fdbc96fdd64378625e52e942aca2599e5d2d18"
+      },
+      {
+        "name": "yeast-2_vs_4",
+        "keel_name": "yeast-2_vs_4",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast-2_vs_4.zip",
+        "sha256_zip": "22ab669e5d6773475a443cdd930925587fcc73cfe1fecf5e96179815a316dd9b",
+        "sha256_dat": "7c0a3b9a5b1e44e0f2492e65d497b0e6c61faa924a15e4abf9a086d7791969d4"
+      },
+      {
+        "name": "yeast-2_vs_8",
+        "keel_name": "yeast-2_vs_8",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast-2_vs_8.zip",
+        "sha256_zip": "e27020899452ccf309f0942801dda1c36527c3c10ab062653f2ec2c425206b8c",
+        "sha256_dat": "5df9554d20257d198cc1f8a3d91adadfc3b2cc5db15afb16bbcff4ab07851e9a"
+      },
+      {
+        "name": "yeast1",
+        "keel_name": "yeast1",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/yeast1.zip",
+        "sha256_zip": "1284f4e3b3320826d7af20019c9cc3e4bd318b0cc8e8df02a70077ab1f63dec7",
+        "sha256_dat": "52ddd9e099eb4bed478430eec046332b53f5e574605e924b301cc1a4c35f4120"
+      },
+      {
+        "name": "yeast3",
+        "keel_name": "yeast3",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRlowerThan9/yeast3.zip",
+        "sha256_zip": "9827788f17f3bcf36d57bb4cb3b0bc278f9aa539843d567cf1c8c884b29bd94d",
+        "sha256_dat": "fda5bea98b4891a3320d02394d11c691eca642cc5cd72e7a206c2cf9cae6092e"
+      },
+      {
+        "name": "yeast4",
+        "keel_name": "yeast4",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast4.zip",
+        "sha256_zip": "dda966d6e09c665bab0325e3481dc0045e7f2fb9a4ddabdf47607ef4031b88b5",
+        "sha256_dat": "2e50d1b43c97875d2071859428d718487086e695a1a6ec559336ccadb40c1ff0"
+      },
+      {
+        "name": "yeast5",
+        "keel_name": "yeast5",
+        "url": "https://sci2s.ugr.es/keel/keel-dataset/datasets/imbalanced/imb_IRhigherThan9p1/yeast5.zip",
+        "sha256_zip": "b5d0b31f7806aeca740f8a40f7bb004ec57432263447112e0d1227dcba6fc253",
+        "sha256_dat": "6c130fd581a617e8600712f633641cd2107a1f5f7f2132c43dea89f2868072a7"
+      }
+    ]
+  },
+  "pima": {
+    "note": "The official code loads Pima from OpenML (data_id=37), not from KEEL. The hashes are taken over the loaded X array (float64) and the label vector y.",
+    "openml_data_id": 37,
+    "X_shape": [
+      768,
+      8
+    ],
+    "sha256_X": "db6367d8ed67a9f06f9276bd075617c0240bd36838c34d7b921f6b21df60036c",
+    "sha256_y": "4dc5a2259526cd11dde0ec7308b7c2f430574be817132ccaf98aa5390a9e6eb6"
+  }
+}

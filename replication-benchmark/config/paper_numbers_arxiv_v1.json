@@ -1,0 +1,190 @@
+{
+  "source": "Upman & Gowda, QC-SMOTE, arXiv:2606.24625v1 [cs.LG], 23 Jun 2026, HTML version (https://arxiv.org/html/2606.24625v1), read 27 Nov 2026",
+  "notes": [
+    "The paper gives no per-dataset numbers; only the summary tables below are available.",
+    "These are the arXiv v1 numbers. The published version (Neurocomputing 711, 135492) is compared in ../replication-published. Tables 3, 6 and 7 here are Tables 3, 8 and 12 there, with the same numbers; Table 2 changed.",
+    "The paper text says the Table 6 p-values are uncorrected, while the repository script labels them Holm-corrected."
+  ],
+  "table2_columns": [
+    "AUC_Score",
+    "AUC_Rank",
+    "AUC_Win",
+    "F1_Score",
+    "F1_Rank",
+    "F1_Win"
+  ],
+  "table2": {
+    "SMOTE": [
+      0.8731,
+      6.25,
+      1,
+      0.7579,
+      6.5167,
+      1
+    ],
+    "B-SMOTE1": [
+      0.8807,
+      4.45,
+      1,
+      0.7792,
+      4.2667,
+      1
+    ],
+    "SMOTE-WE": [
+      0.8667,
+      6.3333,
+      1,
+      0.6464,
+      8.4,
+      1
+    ],
+    "K-SMOTE": [
+      0.8798,
+      4.7,
+      1,
+      0.7936,
+      3.2833,
+      4
+    ],
+    "RSMOTE": [
+      0.8562,
+      7.8667,
+      1,
+      0.7544,
+      6.7167,
+      1
+    ],
+    "SMOTEWB": [
+      0.8689,
+      6.5667,
+      1,
+      0.7692,
+      5.6667,
+      1
+    ],
+    "SMOTE-CD": [
+      0.8799,
+      5.1833,
+      1,
+      0.7567,
+      5.9167,
+      1
+    ],
+    "VS-SMOTE": [
+      0.8977,
+      2.4833,
+      2,
+      0.82,
+      1.9,
+      11
+    ],
+    "QC-SMOTE": [
+      0.9321,
+      1.1667,
+      29,
+      0.8408,
+      1.6667,
+      17
+    ]
+  },
+  "table3_columns": [
+    "AUC",
+    "F1"
+  ],
+  "table3": {
+    "Mild": {
+      "SMOTE": [
+        0.8699,
+        0.8035
+      ],
+      "VS-SMOTE": [
+        0.8936,
+        0.8356
+      ],
+      "QC-SMOTE": [
+        0.9219,
+        0.8433
+      ]
+    },
+    "Moderate": {
+      "SMOTE": [
+        0.9137,
+        0.8195
+      ],
+      "VS-SMOTE": [
+        0.9326,
+        0.8745
+      ],
+      "QC-SMOTE": [
+        0.9643,
+        0.8917
+      ]
+    },
+    "High": {
+      "SMOTE": [
+        0.8087,
+        0.5806
+      ],
+      "VS-SMOTE": [
+        0.8442,
+        0.7018
+      ],
+      "QC-SMOTE": [
+        0.8878,
+        0.7621
+      ]
+    }
+  },
+  "table6_columns": [
+    "AUC_p",
+    "F1_p"
+  ],
+  "table6": {
+    "SMOTE": [
+      1.5e-05,
+      1.9e-05
+    ],
+    "B-SMOTE1": [
+      1.5e-05,
+      5.8e-05
+    ],
+    "K-SMOTE": [
+      1.5e-05,
+      0.0051
+    ],
+    "RSMOTE": [
+      1.5e-05,
+      1.9e-05
+    ],
+    "SMOTE-CD": [
+      1.5e-05,
+      2.6e-05
+    ],
+    "VS-SMOTE": [
+      1.5e-05,
+      0.127
+    ]
+  },
+  "table7_columns": [
+    "MeanRuntime_s",
+    "Relative"
+  ],
+  "table7": {
+    "SMOTE": [
+      0.0009,
+      1.0
+    ],
+    "K-SMOTE": [
+      0.009,
+      9.84
+    ],
+    "VS-SMOTE": [
+      0.1905,
+      208.73
+    ],
+    "QC-SMOTE": [
+      0.036,
+      39.47
+    ]
+  }
+}

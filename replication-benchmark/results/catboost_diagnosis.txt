@@ -1,0 +1,17 @@
+catboost 1.2.10, logical CPUs 16
+           Dataset QC-SMOTE branch (25 folds) Threads    AUC  Macro F1  AUC repo  Macro F1 repo
+            yeast5        duplication only 25 default 0.9913    0.8778    0.9913         0.8777
+            yeast5        duplication only 25       1 0.9913    0.8778    0.9913         0.8777
+            yeast5        duplication only 25       4 0.9913    0.8778    0.9913         0.8777
+      yeast-2_vs_8        duplication only 25 default 0.8717    0.7536    0.8713         0.7536
+      yeast-2_vs_8        duplication only 25       1 0.8717    0.7536    0.8713         0.7536
+      yeast-2_vs_8        duplication only 25       4 0.8717    0.7536    0.8713         0.7536
+yeast-1-2-8-9_vs_7        duplication only 25 default 0.7383    0.5655    0.7373         0.5609
+yeast-1-2-8-9_vs_7        duplication only 25       1 0.7383    0.5655    0.7373         0.5609
+yeast-1-2-8-9_vs_7        duplication only 25       4 0.7383    0.5655    0.7373         0.5609
+yeast-1-4-5-8_vs_7        duplication only 25 default 0.7029    0.5616    0.7030         0.5616
+yeast-1-4-5-8_vs_7        duplication only 25       1 0.7029    0.5616    0.7030         0.5616
+yeast-1-4-5-8_vs_7        duplication only 25       4 0.7029    0.5616    0.7030         0.5616
+            glass0               synthetic 25 default 0.9351    0.8687    0.9348         0.8590
+            glass0               synthetic 25       1 0.9351    0.8687    0.9348         0.8590
+            glass0               synthetic 25       4 0.9351    0.8687    0.9348         0.8590

@@ -1,0 +1,5 @@
+SMOTE      mean=0.0019s  1.00x
+K-SMOTE    mean=0.0793s  42.23x
+VS-SMOTE   mean=1.3846s  737.77x
+QC-SMOTE   mean=0.0882s  46.97x
+wrote <folder>\vendor\QC-SMOTE\results\table7_runtime.csv

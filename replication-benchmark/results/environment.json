@@ -1,0 +1,34 @@
+{
+  "finished_utc": "2026-11-28T00:17:42+00:00",
+  "qc_smote_commit": "7fdece814bde7b50bff588075e95b1cc76da85ed",
+  "python": "3.11.9",
+  "python_implementation": "CPython",
+  "operating_system": "Windows-10-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "logical_cpus": 16,
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.0",
+    "imbalanced-learn": "0.14.1",
+    "pandas": "2.3.3",
+    "catboost": "1.2.10",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "environment_variables_set": {
+    "PYTHONHASHSEED": "0",
+    "SCIKIT_LEARN_DATA": "vendor/sklearn_data"
+  },
+  "runs": 2,
+  "table7_runtime_run": true,
+  "duration_seconds": {
+    "tables_from_authors_csv": 1.6,
+    "run_1_benchmark": 359.9,
+    "run_1_tables": 1.4,
+    "run_1_runtime": 144.8,
+    "run_2_benchmark": 379.3,
+    "run_2_tables": 1.4
+  },
+  "run_from": "replication_qcsmote.ipynb"
+}

@@ -1,0 +1,11 @@
+# Package versions used when this replication was run (Python 3.11.9, Windows 11, 64-bit).
+# The QC-SMOTE repo only gives lower bounds (numpy>=1.21, etc.), so these versions are pinned
+# to make the results comparable. The full list is in results/pip_freeze.txt.
+numpy==2.2.6
+scipy==1.14.1
+scikit-learn==1.5.0
+imbalanced-learn==0.14.1
+pandas==2.3.3
+catboost==1.2.10
+joblib==1.5.2
+threadpoolctl==3.6.0
